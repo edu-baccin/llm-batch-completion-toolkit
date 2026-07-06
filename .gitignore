@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+cred.json
+*.pem
+*.p8
+.DS_Store
+images/
+out_images/
+*.xlsx
+!sample_prompts.xlsx
+node_modules/
